@@ -1,0 +1,170 @@
+body {
+    background-color: #ffffff;
+    font-family: Arial;
+}
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 90%;
+
+    position: relative;
+    z-index: 10;
+}
+
+a {
+    display: block;
+    width: 300px;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: rgb(230, 6, 6);
+    color: black;
+    text-decoration: none;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+z-index: 10;
+    ;transition: 0.3s
+
+    
+
+}
+.youtube {
+    background-color: red;
+    color: white;
+}
+
+.facebook {
+    background-color: blue;
+    color: white;
+}
+
+.instagram {
+    background-color: deeppink;
+    color: white;
+}
+
+.discord {
+    background-color: #5865F2;
+    color: white;
+}
+
+.tiktok {
+    background-color: #000000;
+    color: white;
+}
+a:hover {
+    transform: scale(1.05);
+
+    position: relative;
+    z-index: 10;
+}
+
+h1 {
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+.sticker {
+    position: fixed;
+
+    width: 140px;
+
+    z-index: 0;
+
+    animation: drift 25s linear infinite;
+}
+.st1 {
+    top: -100px;
+    left: 90%;
+}
+
+.st2 {
+    top: -350px;
+    left: 65%;
+}
+
+.st3 {
+    top: -600px;
+    left: 20%;
+}
+
+.st4 {
+    top: -850px;
+    left: 80%;
+}
+
+.st5 {
+    top: -1100px;
+    left: 40%;
+}
+
+.st6 {
+    top: -1350px;
+    left: 10%;
+
+    .st7 {
+    top: -1600px;
+    left: 75%;
+}
+
+.st8 {
+    top: -1850px;
+    left: 25%;
+}
+
+.st9 {
+    top: -2100px;
+    left: 55%;
+}
+
+.st10 {
+    top: -2350px;
+    left: 85%;
+}
+
+.st11 {
+    top: -2600px;
+    left: 35%;
+}
+
+.st12 {
+    top: -2850px;
+    left: 5%;
+}
+
+}
+.st1 {
+    animation-duration: 22s;
+}
+
+.st2 {
+    animation-duration: 27s;
+}
+
+.st3 {
+    animation-duration: 24s;
+}
+
+.st4 {
+    animation-duration: 30s;
+}
+
+.st5 {
+    animation-duration: 26s;
+}
+
+.st6 {
+    animation-duration: 21s;
+}
+@keyframes drift {
+
+    from {
+        transform: translate(0px, 0px);
+    }
+
+    to {
+        transform: translate(-1200px, 4000px);
+    }
+
+}
